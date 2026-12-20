@@ -50,7 +50,7 @@ public class VisualsMod implements ClientModInitializer {
     }
 
     private static boolean hidden(Minecraft mc) {
-        return mc.player == null || mc.level == null || mc.options.hideGui;
+        return mc.player == null || mc.level == null
     }
 
     private static String time(int ticks) {
